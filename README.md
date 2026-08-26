@@ -1,5 +1,3 @@
-# proj1
-
 ## 1. Problem Statement Overview
 
 This project is a minimal Java application built with Maven to demonstrate a basic software build and execution flow. The goal is to provide a simple example that can be compiled, packaged, and run in a standard Java environment, including CI/CD workflows such as Jenkins.
@@ -40,3 +38,7 @@ Run the following commands:
 ```bash
 java -version
 mvn -version
+```
+
+### Name - Chandan S
+### Assignment - Project 1.1 - Implementing Jenkins Pipeline as Code Using Jenkinsfile
